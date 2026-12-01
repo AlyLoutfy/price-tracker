@@ -1,5 +1,12 @@
 {
-  "problems": {},
-  "checkedAt": "2026-11-30T12:13:16.942Z",
+  "problems": {
+    "asics-gel-excite-11": {
+      "label": "ASICS GEL-EXCITE 11 · Foggy Teal/Ocean Haze · EU 42.5 · Standard",
+      "detail": "ASICS product request failed: HTTP 404",
+      "since": "2026-12-01T02:25:36.614Z",
+      "reportedAt": "2026-12-01T02:25:36.614Z"
+    }
+  },
+  "checkedAt": "2026-12-01T02:25:36.614Z",
   "lateNoticeAt": "2026-11-30T12:13:16.942Z"
 }
