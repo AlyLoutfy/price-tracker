@@ -34,7 +34,7 @@
       "referencePrice": 100,
       "currency": "EUR",
       "inStock": true,
-      "checkedAt": "2026-12-08T13:40:02.418Z"
+      "checkedAt": "2026-12-09T00:21:02.761Z"
     }
   },
   "asics-gel-challenger-15-clay": {
@@ -47,7 +47,7 @@
       "referencePrice": 120,
       "currency": "EUR",
       "inStock": true,
-      "checkedAt": "2026-12-08T13:40:02.892Z"
+      "checkedAt": "2026-12-09T00:21:03.182Z"
     }
   },
   "asics-gel-excite-11": {
@@ -73,7 +73,7 @@
       "inStock": true,
       "price": 2590,
       "currency": "EGP",
-      "checkedAt": "2026-12-08T13:40:03.316Z",
+      "checkedAt": "2026-12-09T00:21:03.646Z",
       "alerted": true
     }
   }
