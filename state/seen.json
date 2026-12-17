@@ -34,7 +34,7 @@
       "referencePrice": 100,
       "currency": "EUR",
       "inStock": true,
-      "checkedAt": "2026-12-16T22:16:08.694Z"
+      "checkedAt": "2026-12-17T02:33:54.366Z"
     }
   },
   "asics-gel-challenger-15-clay": {
@@ -47,7 +47,7 @@
       "referencePrice": 120,
       "currency": "EUR",
       "inStock": true,
-      "checkedAt": "2026-12-16T22:16:08.995Z"
+      "checkedAt": "2026-12-17T02:33:54.698Z"
     }
   },
   "asics-gel-excite-11": {
@@ -60,7 +60,7 @@
       "referencePrice": 90,
       "currency": "EUR",
       "inStock": false,
-      "checkedAt": "2026-12-16T22:16:09.297Z"
+      "checkedAt": "2026-12-17T02:33:55.364Z"
     }
   },
   "zara-chinos-light-beige-38": {
@@ -72,7 +72,7 @@
       "inStock": true,
       "price": 2590,
       "currency": "EGP",
-      "checkedAt": "2026-12-16T22:16:09.672Z",
+      "checkedAt": "2026-12-17T02:33:55.763Z",
       "alerted": true
     }
   }
