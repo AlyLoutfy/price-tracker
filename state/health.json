@@ -1,12 +1,5 @@
 {
-  "problems": {
-    "zara-chinos-light-beige-38": {
-      "label": "Zara comfort textured chino trousers · Light beige · 38",
-      "detail": "Zara product request failed: HTTP 403",
-      "since": "2026-12-27T17:21:55.528Z",
-      "reportedAt": "2026-12-27T17:21:55.528Z"
-    }
-  },
-  "checkedAt": "2026-12-27T17:21:55.528Z",
+  "problems": {},
+  "checkedAt": "2026-12-27T21:30:30.918Z",
   "lateNoticeAt": "2026-12-27T17:21:55.528Z"
 }
