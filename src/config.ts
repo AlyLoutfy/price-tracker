@@ -61,7 +61,6 @@ const trackerSchema = z
 
 const trackersSchema = z
   .array(trackerSchema)
-  .min(1)
   .refine((trackers) => new Set(trackers.map((tracker) => tracker.id)).size === trackers.length, {
     message: 'tracker ids must be unique — the id is the key the seen-state is stored under',
   });

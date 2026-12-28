@@ -18,7 +18,11 @@ const tracker = {
 
 describe('loadTrackers', () => {
   it('accepts the committed config', () => {
-    expect(loadTrackers().length).toBeGreaterThan(0);
+    expect(() => loadTrackers()).not.toThrow();
+  });
+
+  it('accepts an empty list, for when nothing is tracked', () => {
+    expect(loadTrackers(configFile([]))).toEqual([]);
   });
 
   it('rejects a misspelt option instead of silently not filtering', () => {
